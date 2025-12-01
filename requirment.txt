@@ -1,0 +1,8 @@
+psycopg2-binary
+boto3
+langchain 
+langchain-openai 
+langgraph 
+psycopg2-binary
+langgraph
+streamlit 
